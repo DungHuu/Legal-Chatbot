@@ -1,0 +1,80 @@
+# ══════════════════════════════════════════════
+# Chatbot BĐS Viva — Requirements
+# ══════════════════════════════════════════════
+
+# ── Core Server ──
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# ── LLM Providers ──
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0
+
+# ── RAG: Vector Store + Hybrid Search ──
+langchain-qdrant>=0.2.0
+qdrant-client>=1.9.0
+rank-bm25>=0.2.2
+
+# ── Web Search ──
+tavily-python>=0.3.0
+langchain-tavily>=0.2.11
+
+# ── Observability ──
+langfuse>=2.0.0
+
+# ── Database ──
+psycopg[binary]>=3.1.0
+psycopg_pool>=3.1.0
+pymongo[srv]>=4.6.0
+
+# ── Auth ──
+PyJWT>=2.8.0
+bcrypt>=4.1.0
+email-validator>=2.1.0
+
+# ── Reranker: Cross-Encoder ONNX INT8 ──
+sentence-transformers>=3.0.0
+optimum[onnxruntime]>=1.20.0
+onnx>=1.16.0
+
+# ── Utils ──
+requests>=2.31.0
+pytz>=2024.1
+
+# ══════════════════════════════════════════════
+# Voice (pip install -r requirements.txt)
+# ══════════════════════════════════════════════
+
+# ── WebSocket ──
+websockets>=12.0
+
+# ── STT: OpenAI Whisper API ──
+openai>=1.12.0
+
+# ── STT: Groq Whisper (nhanh hơn, free tier) ──
+groq>=0.4.0
+
+# ── TTS: Edge-TTS (Microsoft, miễn phí) ──
+edge-tts>=6.1.0
+
+# ── Audio Processing ──
+numpy>=1.24.0
+num2words>=0.5.13
+
+# ── TTS: VietTTS server ──
+httpx>=0.28.0
+
+# ── TTS: VieNeu (local Vietnamese TTS) ──
+vieneu>=0.1.0
+
+# ── VAD: Silero (chính xác hơn Energy+ZCR fallback) ──
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# ── Cache: Redis ──
+redis>=5.0.0
